@@ -5,7 +5,7 @@ A beginner-friendly Machine Learning project that classifies SMS text messages a
 > **Project by:** Rahul Verma  
 > **LinkedIn:** https://www.linkedin.com/in/rahulverma0316/
 
-**Live demo:** Add your Streamlit Community Cloud URL here after deployment.
+**Live demo:** (https://sms-detection-ai.streamlit.app/)
 
 ---
 
